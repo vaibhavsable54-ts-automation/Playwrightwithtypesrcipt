@@ -1,0 +1,23 @@
+[
+    {
+        "username": "v@gmail.com",
+        "password":"admin@123"
+    },
+    {
+        "username": "vaibhav@gmail.com",
+        "password":"admin@1857623"
+
+    },
+    {
+        "username": "",
+        "password":"admin@123"
+    },
+    {
+        "username": "vaibhav@gmail.com",
+        "password":""
+    },
+    {
+        "username": "",
+        "password":""
+    }
+]
