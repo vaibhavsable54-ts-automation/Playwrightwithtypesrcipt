@@ -14,6 +14,8 @@ test("Fill the address for checkout", async ({homepage,Searchresultpage,producti
 
     await Searchresultpage.selectandclickproduct("MacBook Air");
 
+    
+
     await productinfopage.addproductquantitycount("1");
 
     await productinfopage.redirectusertocheckout();
