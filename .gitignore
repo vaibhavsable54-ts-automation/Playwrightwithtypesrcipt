@@ -5,9 +5,12 @@ node_modules/
 # Playwright Reports
 #########################################################
 playwright-report/
+playwright-html-report/
 blob-report/
 reports/
 test-results/
+report.json
+results.xml
 
 # Allure Reports
 #########################################################
