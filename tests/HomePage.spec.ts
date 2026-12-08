@@ -4,12 +4,10 @@ import { expect,test } from '../src/fixtures/Pagefixture.js'
 
 test.beforeEach(async ({loginpage})=>
 {
-    
 
     await loginpage.gotologinpage();
 
     await loginpage.dologin(process.env.USER_NAME!,process.env.PASSWORD!);
-
     
 })
 
